@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    e3881d0a-a935-44b7-9c6d-2edb5ff2f68a: 09fa9750-992b-4914-56ff-f92b6e39bdb9/b81d6ca30811aad3698083a98765f0dd/Data/spine2_tattoo.png
+  Assets:
+    - !<FileTexture/e3881d0a-a935-44b7-9c6d-2edb5ff2f68a>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 953
+        Height: 883
+  SourceHash: b81d6ca30811aad3698083a98765f0dd
+  FileHash: c330e3d48798cd6b7083615938e61cfd
+  NativePackageItems:
+    []

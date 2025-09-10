@@ -1,0 +1,175 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 168
+    values:
+      - |2-
+         -5.jpg
+      - 2D Makeup Helper.lspkg
+      - 2D Makeup Helper.lspkg/2D Makeup__PLACE_IN_SCENE.prefab
+      - 2D Makeup Helper.lspkg/Materials
+      - 2D Makeup Helper.lspkg/Materials/Blush0.mat
+      - 2D Makeup Helper.lspkg/Materials/Eyebrows0.mat
+      - 2D Makeup Helper.lspkg/Materials/Eyelashes0.mat
+      - 2D Makeup Helper.lspkg/Materials/Eyeliner0.mat
+      - 2D Makeup Helper.lspkg/Materials/Eyeshadows0_1.mat
+      - 2D Makeup Helper.lspkg/Materials/Eyeshadows0_2.mat
+      - 2D Makeup Helper.lspkg/Materials/Eyeshadows0_3.mat
+      - 2D Makeup Helper.lspkg/Materials/Lipgloss0.mat
+      - 2D Makeup Helper.lspkg/Materials/Lips0.mat
+      - 2D Makeup Helper.lspkg/Scripts
+      - 2D Makeup Helper.lspkg/Scripts/LipsController.js
+      - 2D Makeup Helper.lspkg/Scripts/MakeupController.js
+      - 2D Makeup Helper.lspkg/Shaders
+      - 2D Makeup Helper.lspkg/Shaders/Blush.ss_graph
+      - 2D Makeup Helper.lspkg/Textures
+      - 2D Makeup Helper.lspkg/Textures/mask_blush.jpg
+      - 2D Makeup Helper.lspkg/Textures/mask_eyebrows.jpg
+      - 2D Makeup Helper.lspkg/Textures/mask_eyelashes.jpg
+      - 2D Makeup Helper.lspkg/Textures/mask_eyeliner.jpg
+      - 2D Makeup Helper.lspkg/Textures/mask_eyeshadow_1.jpg
+      - 2D Makeup Helper.lspkg/Textures/mask_eyeshadow_2.jpg
+      - 2D Makeup Helper.lspkg/Textures/mask_eyeshadow_3.jpg
+      - 2D Makeup Helper.lspkg/Textures/mask_lip_gloss.jpg
+      - 2D Makeup Helper.lspkg/Textures/mask_lips_closed.jpg
+      - 2D Makeup Helper.lspkg/Textures/mask_lips_opened.jpg
+      - 2D Makeup Helper.lspkg/package.native
+      - 3D Body Tracking.bodyTracking3D
+      - Base.png
+      - Box.mesh
+      - Echopark.hdr
+      - Face Image Picker Texture.faceImagePickerTexture
+      - Face Logos.lspkg
+      - Face Logos.lspkg/Face Logos__PUT_UNDER_MAIN_CAM.prefab
+      - Face Logos.lspkg/Materials
+      - Face Logos.lspkg/Materials/FaceLogo.mat
+      - Face Logos.lspkg/Screen Texture.screenTexture
+      - Face Logos.lspkg/Scripts
+      - Face Logos.lspkg/Scripts/FaceLogoController.js
+      - Face Logos.lspkg/Shaders
+      - Face Logos.lspkg/Shaders/FaceLogo.ss_graph
+      - Face Logos.lspkg/Textures
+      - Face Logos.lspkg/Textures/Image.png
+      - Face Logos.lspkg/Textures/full_no_eye_lips.png
+      - Face Logos.lspkg/package.native
+      - Face Mesh 2.facemesh
+      - Face Mesh 2.mat
+      - Face Mesh 3.mat
+      - Face Mesh.facemesh
+      - Face Mesh.mat
+      - FaceMeshTexture.jpg
+      - Head.mesh
+      - Image 2.png
+      - Image.mat
+      - Image.png
+      - MaterialParams.png
+      - Normal.png
+      - Nuclei VFX.lspkg
+      - Nuclei VFX.lspkg/Body Segmentation Large.segmentationTexture
+      - Nuclei VFX.lspkg/Device Camera Texture.deviceCameraTexture
+      - Nuclei VFX.lspkg/Fonts
+      - Nuclei VFX.lspkg/Fonts/Lato-Bold.ttf
+      - Nuclei VFX.lspkg/Fonts/Lato-Regular.ttf
+      - Nuclei VFX.lspkg/Full Body Mesh.bodyMesh
+      - Nuclei VFX.lspkg/Materials
+      - Nuclei VFX.lspkg/Materials/Body.mat
+      - Nuclei VFX.lspkg/Materials/CC.mat
+      - Nuclei VFX.lspkg/Materials/Hand.mat
+      - Nuclei VFX.lspkg/Materials/Info Card Background.mat
+      - Nuclei VFX.lspkg/Materials/SpritePreset.mat
+      - Nuclei VFX.lspkg/Materials/SpritePreset2.mat
+      - Nuclei VFX.lspkg/Meshes
+      - Nuclei VFX.lspkg/Meshes/Resource.mesh
+      - Nuclei VFX.lspkg/Nuclei__PLACE_IN_SCENE.prefab
+      - Nuclei VFX.lspkg/Render Targets
+      - Nuclei VFX.lspkg/Render Targets/Pos X.renderTarget
+      - Nuclei VFX.lspkg/Render Targets/Pos Y.renderTarget
+      - Nuclei VFX.lspkg/Render Targets/Pos Z.renderTarget
+      - Nuclei VFX.lspkg/Render Targets/Render Target.renderTarget
+      - Nuclei VFX.lspkg/Render Targets/Segmentation.renderTarget
+      - Nuclei VFX.lspkg/Screen Texture.screenTexture
+      - Nuclei VFX.lspkg/Scripts
+      - Nuclei VFX.lspkg/Scripts/Interaction.js
+      - Nuclei VFX.lspkg/Scripts/LICENSE.js
+      - Nuclei VFX.lspkg/Scripts/LSQuickScripts.js
+      - Nuclei VFX.lspkg/Shaders
+      - Nuclei VFX.lspkg/Shaders/Body.ss_graph
+      - Nuclei VFX.lspkg/Shaders/CC.ss_graph
+      - Nuclei VFX.lspkg/Shaders/Hand.ss_graph
+      - Nuclei VFX.lspkg/Shaders/Info Card Background.ss_graph
+      - Nuclei VFX.lspkg/Shaders/SpritePreset1.ss_graph
+      - Nuclei VFX.lspkg/Textures
+      - Nuclei VFX.lspkg/Textures/BaseTex.png
+      - Nuclei VFX.lspkg/Textures/Icon.png
+      - Nuclei VFX.lspkg/Tracking
+      - Nuclei VFX.lspkg/Tracking/Body Tracking Asset.bodyTracking3D
+      - Nuclei VFX.lspkg/Tracking/Hand Segmentation.objectTrackingTexture
+      - Nuclei VFX.lspkg/VFX 2.0
+      - Nuclei VFX.lspkg/VFX 2.0/Particles on mesh.vfxgraph
+      - Nuclei VFX.lspkg/package.native
+      - Occluder.mat
+      - PBR 2.mat
+      - PBR.mat
+      - Photo.lspkg
+      - Photo.lspkg/Materials
+      - Photo.lspkg/Materials/FaceMaskGraphPreset.mat
+      - Photo.lspkg/Materials/RetouchPreset.mat
+      - Photo.lspkg/Photo__PUT_UNDER_MAIN_CAM.prefab
+      - Photo.lspkg/Shaders
+      - Photo.lspkg/Shaders/FaceMaskGraphPreset1.ss_graph
+      - Photo.lspkg/Textures
+      - Photo.lspkg/Textures/Asset.Texture.png
+      - Photo.lspkg/Textures/Asset1.Texture.jpg
+      - "Photo.lspkg/Textures/example_texture [REMOVE_ME].png"
+      - Photo.lspkg/Textures/full_no_eye_lips.png
+      - Photo.lspkg/package.native
+      - Photo.lspkg/retouch.glsl
+      - Scripts
+      - Scripts/Tattoo Segmentation.lspkg
+      - Scripts/Tattoo Segmentation.lspkg/Device Camera Texture.deviceCameraTexture
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Body Tracking Asset 2.bodyTracking3D
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Materials
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Materials/Flat.mat
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Materials/Mip Maps Enabled
+      - "Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Materials/Mip Maps Enabled/face_tattoo_material [EDIT_BASE_TEXTURE].mat"
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Materials/Mip Maps Enabled/left_arm_tattoo_material.mat
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Materials/Mip Maps Enabled/left_fore_arm_tattoo_material.mat
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Materials/Mip Maps Enabled/neck_tattoo_material.mat
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Materials/Mip Maps Enabled/right_arm_tattoo_material.mat
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Materials/Mip Maps Enabled/right_fore_arm_tattoo_material.mat
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Materials/Mip Maps Enabled/spine2_tattoo_material.mat
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Materials/Segmentation Materials
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Materials/Segmentation Materials/portrait_background_segmentation_material.mat
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Materials/Segmentation Materials/upper_garment_segmentation_material.mat
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Meshes
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Meshes/Face Mesh.facemesh
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Script
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Script/Readme.js
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Shader
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Shader/Flat.ss_graph
+      - "Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Shader/face_tattoo_material [EDIT_BASE_TEXTURE].ss_graph"
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Shader/left_arm_tattoo_material.ss_graph
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Shader/neck_tattoo_material.ss_graph
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Shader/portrait_background_segmentation_material.ss_graph
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/TattooSegmentation__PUT_UNDER_MAIN_CAM.prefab
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Textures
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Textures/Segmentation Texture
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Textures/Segmentation Texture/Portrait Background Segmentation.segmentationTexture
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Textures/Segmentation Texture/Upper Garment Segmentation.segmentationTexture
+      - "Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Textures/face_tattoo [EDIT_IN_IMAGE_EDITING_TOOL].png"
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Textures/left_fore_arm_tattoo.png
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Textures/left_right_arm_tattoo.png
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Textures/neck_tattoo.png
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Textures/right_fore_arm_tattoo.png
+      - Scripts/Tattoo Segmentation.lspkg/Tattoo Segmentation Resources/Textures/spine2_tattoo.png
+      - face_mesh.ss_graph
+      - flat.ss_graph
+      - jnkbb 2.png
+      - jnkbb 3.png
+      - jnkbb.png
+      - occluder.ss_graph
+      - pbr.ss_graph
+      - stickerrrr.png
+      - tatto.mat
+  options: 4

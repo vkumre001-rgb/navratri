@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    d2e870b3-3c92-4ffa-8f13-1783812e5314: 06c5d0c8-1723-0336-a215-45a64cda4e89/b1c3cde6fc3fbd98e0d6fa4c20e61fb0/Data/Asset1.Texture.jpg
+  Assets:
+    - !<FileTexture/d2e870b3-3c92-4ffa-8f13-1783812e5314>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 522
+        Height: 790
+  SourceHash: b1c3cde6fc3fbd98e0d6fa4c20e61fb0
+  FileHash: 845a7ddc955d93e2905b4d9e4abb7316
+  NativePackageItems:
+    []

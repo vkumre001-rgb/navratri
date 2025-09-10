@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    97e7f871-0422-4b48-9ec6-e95bb6e15c5b: 0cb26299-a3fd-5e56-3042-9542772c92cb/5df7a4d13696d0c40301e44f1f420d39/Data/left_fore_arm_tattoo.png
+  Assets:
+    - !<FileTexture/97e7f871-0422-4b48-9ec6-e95bb6e15c5b>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 378
+        Height: 721
+  SourceHash: 5df7a4d13696d0c40301e44f1f420d39
+  FileHash: 1e83ac41f9749167b478abc737aba223
+  NativePackageItems:
+    []

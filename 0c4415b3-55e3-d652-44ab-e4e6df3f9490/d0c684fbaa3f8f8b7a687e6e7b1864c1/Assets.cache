@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    8c863b06-79a8-4ea3-b79e-0e2fa2861621: "0c4415b3-55e3-d652-44ab-e4e6df3f9490/d0c684fbaa3f8f8b7a687e6e7b1864c1/Data/example_texture [REMOVE_ME].png"
+  Assets:
+    - !<FileTexture/8c863b06-79a8-4ea3-b79e-0e2fa2861621>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1019
+        Height: 1019
+  SourceHash: d0c684fbaa3f8f8b7a687e6e7b1864c1
+  FileHash: d436d6f262d5e3d33d11e0a4744cd388
+  NativePackageItems:
+    []
